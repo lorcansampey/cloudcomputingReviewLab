@@ -1,4 +1,4 @@
-const API = "YOUR_API";
+const API = "arn:aws:apigateway:eu-west-1::/apis/rk7xx2shs0/routes/zuqo3l0";
 
 async function uploadFile() {
     const file = document.getElementById("fileInput").files[0];
